@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&family=Fira+Code&display=swap" rel="stylesheet">
+
+    <title>Probando GitHubPage</title>
+    <style>
+        * {
+            font-family: Inter, sans-serif;
+        }
+        
+        body {
+            background-color: whitesmoke;
+        }
+        /* primer boton */
+        li {
+            list-style-type: none;
+            margin-right: 20px;
+            display: inline-block;
+            border: 1px solid lightblue;
+            background-color: #287dfc;
+            border-radius: 6px;
+            padding: 10px 16px;
+            transition: 0.8s;
+        }
+
+        li > a {
+            color: white;
+        }
+
+        li:hover {
+            background-color: #0b5ed7;
+        }
+
+        /* segundo boton */
+
+        li + li {
+            background-color: #a8e6a3;
+        }
+
+        li + li > a {
+            color: #064b00;
+        }
+
+        li + li:hover {
+            background-color: #94d88f;
+        }
+
+        /* los vínculos */
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Probando GitHubPage</h1>
+
+    <hr>
+    <h2>Menu</h2>
+    <ul>
+        <li>
+            <a href="html/1-posicionamiento-flotante.html" target="_blank">Ver ejercicio 1</a>
+        </li>
+        <li>
+            <a href="html/2-posicionamiento-maquetado.html" target="_blank">Ver ejercicio 2</a>
+        </li>
+    </ul>
+</body>
+</html>
